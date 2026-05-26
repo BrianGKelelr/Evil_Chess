@@ -11,6 +11,10 @@ qt_add_executable(EvilChess
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    board.h board.cpp
+    model.h model.cpp
+    spot.h spot.cpp
+    piece.h piece.cpp
 )
 
 target_link_libraries(EvilChess
